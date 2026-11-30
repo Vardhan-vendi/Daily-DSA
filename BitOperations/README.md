@@ -95,13 +95,13 @@ A structured collection of Bit Manipulation problems in Java, organized from Beg
 - [ 5 ] 15. Check Whether Two Numbers Have Opposite Signs
   - Concept: XOR / Sign bit
 
-- [ ] 16. Find the Complement of a Number
+- [ 6 ] 16. Find the Complement of a Number
   - Concept: NOT and Bit Masking
 
-- [ ] 17. Reverse the Bits of an Integer
+- [ 7 ] 17. Reverse the Bits of an Integer
   - Concept: Bit Shifting
 
-- [ ] 18. Count Differing Bits Between Two Numbers
+- [ 8 ] 18. Count Differing Bits Between Two Numbers
   - Concept: XOR and Set Bit Counting
 
 ---
@@ -110,25 +110,25 @@ A structured collection of Bit Manipulation problems in Java, organized from Beg
 
 **Focus:** Advanced XOR patterns, bit counting, and bitmasking.
 
-- [ ] 19. Find the Single Number When Others Appear Twice
+- [ 9 ] 19. Find the Single Number When Others Appear Twice
   - Concept: XOR
 
-- [ ] 20. Find the Single Number When Others Appear Three Times
+- [ 10 ] 20. Find the Single Number When Others Appear Three Times
   - Concept: Bit Counting
 
-- [ ] 21. Find Two Numbers Appearing Once When Others Appear Twice
+- [ 11 ] 21. Find Two Numbers Appearing Once When Others Appear Twice
   - Concept: XOR Partitioning
 
-- [ ] 22. Generate All Subsets of an Array
+- [ 12 ] 22. Generate All Subsets of an Array
   - Concept: Bitmasking
 
-- [ ] 23. Find the XOR of Numbers from 1 to N
+- [ 13 ] 23. Find the XOR of Numbers from 1 to N
   - Concept: XOR Pattern
 
-- [ ] 24. Calculate XOR of a Range [L, R]
+- [ 14 ] 24. Calculate XOR of a Range [L, R]
   - Concept: Prefix XOR
 
-- [ ] 25. Find the Total Number of Bits Needed to Convert A to B
+- [ 15 ] 25. Find the Total Number of Bits Needed to Convert A to B
   - Concept: XOR and Set Bit Counting
 
 ---
